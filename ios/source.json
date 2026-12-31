@@ -1,0 +1,31 @@
+{
+  "name": "VOTube",
+  "identifier": "com.youtubetranslator.source",
+  "iconURL": "https://raw.githubusercontent.com/ferzmaz/votube/main/ios/icon.png",
+  "apps": [
+    {
+      "name": "VOTube",
+      "bundleIdentifier": "com.youtubetranslator.ios",
+      "developerName": "ferzmaz",
+      "subtitle": "YouTube with voice-over translation",
+      "localizedDescription": "YouTube with voice-over translation, a mini player and background playback. Based on VOTube by Kanoel7.",
+      "iconURL": "https://raw.githubusercontent.com/ferzmaz/votube/main/ios/icon.png",
+      "tintColor": "FF443A",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/ferzmaz/votube/releases/download/ios-v1.0.0/VOTube-iOS-v1.0.0.ipa",
+          "size": 501468,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/ferzmaz/votube/main/ios/source.json"
+}
